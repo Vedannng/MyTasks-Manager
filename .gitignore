@@ -73,3 +73,33 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Dependencies
+node_modules/
+
+# React Native
+.expo/
+.expo-shared/
+.metro-health-check*
+
+# Android
+android/build/
+android/.gradle/
+android/local.properties
+android/app/build/
+
+# iOS
+ios/Pods/
+ios/build/
+ios/DerivedData/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Debug files
+*.log
+
+# OS files
+.DS_Store

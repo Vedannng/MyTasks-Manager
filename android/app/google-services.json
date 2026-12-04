@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "343839696758",
+    "project_id": "exam-a91e3",
+    "storage_bucket": "exam-a91e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343839696758:android:d2c1f8435ed536997f3c57",
+        "android_client_info": {
+          "package_name": "com.mytasks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASeDCrIZaQHFFSJltibprd9HqKMaHn3_I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
